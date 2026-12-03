@@ -80,7 +80,7 @@ PostgreSQL · MySQL · Docker · Git · GitHub Actions · MLflow · Jupyter Note
 ### 🏆 Achievements & Coding Profiles
 
 - Selected for **Amazon ML Summer School 2026**.
-- Solved **425+ problems on LeetCode**.
+
 
 [![LeetCode](https://img.shields.io/badge/LeetCode-Demodox-orange?style=for-the-badge&logo=leetcode)](https://leetcode.com/u/Demodox/)
 [![GitHub](https://img.shields.io/badge/GitHub-Demodox-black?style=for-the-badge&logo=github)](https://github.com/demodox)
