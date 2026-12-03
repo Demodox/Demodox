@@ -1,39 +1,101 @@
-## Profile
+# Hi, I'm Kuntal Mondal 👋
+
+### AI/ML Enthusiast | Generative AI | Agentic AI | Python
+
+I'm an MCA student at **NIT Raipur**, passionate about building intelligent applications using Machine Learning, Generative AI, and Agentic AI.
+
+I enjoy exploring AI technologies, solving challenging problems, and building practical projects that address real-world problems.
+
+---
+
+### 🚀 Areas of Interest
+
+- 🤖 Machine Learning & Deep Learning
+- 🧠 Generative AI & Large Language Models (LLMs)
+- 🔗 Retrieval-Augmented Generation (RAG)
+- 🕸️ Agentic AI & Multi-Agent Systems
+- 📊 Data Science & Predictive Analytics
+
+### 🛠️ Tech Stack
+
+**Programming Languages**
+
+Python · C++ · SQL
+
+**AI / Machine Learning**
+
+Scikit-learn · XGBoost · PyTorch · Pandas · NumPy · Optuna
+
+**Generative AI**
+
+LangChain · RAG · FAISS · ChromaDB · Hugging Face · Gemini API · Prompt Engineering
+
+**Backend & APIs**
+
+FastAPI · Flask · Streamlit · REST APIs · Pydantic
+
+**Databases & Tools**
+
+PostgreSQL · MySQL · Docker · Git · GitHub Actions · MLflow · Jupyter Notebook
+
+---
+
+### 💻 Featured Projects
+
+**1. Multi-Agent Indian Stock Research System**
+
+- Building an AI-powered multi-agent system for Indian stock market research.
+- Integrates financial data, market news, and LLM-powered analysis.
+- Uses agent-based workflows to generate structured research reports.
+
+**2. FraudShield – Federated Learning-Based Fraud Detection**
+
+- Developed a privacy-preserving fraud detection system using Federated Learning.
+- Implemented FedAvg and FedProx with Flower and PyTorch.
+- Compared federated MLP performance against a centralized XGBoost baseline.
+
+**3. Medical & Legal Document QA**
+
+- Built a domain-aware RAG application for medical and legal document question answering.
+- Implemented hybrid retrieval, cross-encoder reranking, and hallucination detection.
+- Integrated Gemini and Groq-powered LLMs.
+
+**4. Indian Startup Funding Dashboard**
+
+- Developed an interactive dashboard to analyze Indian startup funding trends.
+- Used PostgreSQL, Python, Pandas, and Streamlit.
+- Explored funding patterns across sectors, cities, and companies.
+
+---
+
+### 📈 GitHub Statistics
 
 <p align="center">
-  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=demodox"><img src="https://www.gitskins.com/api/section/hero?username=demodox&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F131608254%3Fu%3D73ba9ec1f7334a0f9418915efffc25f97c5a88c5%26v%3D4" alt="demodox hero visual" /></a>
+  <img src="https://github-readme-stats.vercel.app/api?username=demodox&show_icons=true&theme=tokyonight&hide_border=true" height="165"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=demodox&layout=compact&theme=tokyonight&hide_border=true" height="165"/>
 </p>
-
-**Kuntal Mondal** · Backend or systems engineer
-
-## About
-
-Building useful things and learning in public.
-
-- 👥 **1** followers · **0** following
-
-## Stack
-
-`Jupyter Notebook` ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white) `Dockerfile` ![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-
-## Signals
-
-<table>
-<tr><td align="center"><b>14</b><br/><sub>repos</sub></td><td align="center"><b>0</b><br/><sub>stars</sub></td><td align="center"><b>217</b><br/><sub>contributions</sub></td></tr>
-</table>
-
-## Projects
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/projects?username=demodox&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F131608254%3Fu%3D73ba9ec1f7334a0f9418915efffc25f97c5a88c5%26v%3D4" alt="demodox projects visual" />
+  <img src="https://streak-stats.demolab.com?user=demodox&theme=tokyonight&hide_border=true" />
 </p>
 
-## Contact
+---
 
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/social?username=demodox&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F131608254%3Fu%3D73ba9ec1f7334a0f9418915efffc25f97c5a88c5%26v%3D4" alt="demodox social visual" />
-</p>
+### 🏆 Achievements & Coding Profiles
 
-<a href="https://github.com/demodox">GitHub</a>
+- Selected for **Amazon ML Summer School 2026**.
+- Solved **425+ problems on LeetCode**.
 
-<p align="center"><sub>Kuntal Mondal · <a href="https://www.gitskins.com/readme-generator?template=community-akshay-kumar-k-887g">Akshay Kumar k</a> template by <a href="https://www.gitskins.com/creators/Akshayk4284">@Akshayk4284</a> · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=demodox">GitSkins</a></sub></p>
+[![LeetCode](https://img.shields.io/badge/LeetCode-Demodox-orange?style=for-the-badge&logo=leetcode)](https://leetcode.com/u/Demodox/)
+[![GitHub](https://img.shields.io/badge/GitHub-Demodox-black?style=for-the-badge&logo=github)](https://github.com/demodox)
+
+---
+
+### 📫 Connect With Me
+
+- **GitHub:** [@demodox](https://github.com/demodox)
+- **LeetCode:** [Demodox](https://leetcode.com/u/Demodox/)
+
+---
+
+⭐ *Always learning, building, and exploring the world of AI.*
