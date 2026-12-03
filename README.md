@@ -2,10 +2,6 @@
 
 ### AI/ML Enthusiast | Generative AI | Agentic AI | Python
 
-I'm an MCA student at **NIT Raipur**, passionate about building intelligent applications using Machine Learning, Generative AI, and Agentic AI.
-
-I enjoy exploring AI technologies, solving challenging problems, and building practical projects that address real-world problems.
-
 ---
 
 ### 🚀 Areas of Interest
