@@ -24,7 +24,7 @@ Scikit-learn · XGBoost · PyTorch · Pandas · NumPy · Optuna
 
 **Generative AI**
 
-LangChain · RAG · FAISS · ChromaDB · Hugging Face · Gemini API · Prompt Engineering
+LangChain . LangGraph · RAG · FAISS · ChromaDB · Hugging Face · Gemini API · Prompt Engineering
 
 **Backend & APIs**
 
